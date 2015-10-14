@@ -1,26 +1,26 @@
 # For everyone
-* [Introduction](introduction)
-* [Troubleshooting](troubleshooting)
-* [FAQ](faq)
+* Introduction
+* Troubleshooting
+* FAQ
 * [Roadmap/Progress](Roadmap Progress)
 
 # For Users
 
-* [Installating splonebox](installation)
-* [Documentation](userdocumentation)
-    * [User Manual](usermanual) (--help)
-    * [Plugin Manual](pluginmanual)
+* Installating splonebox
+* Documentation
+    * User Manual (--help)
+    * Plugin Manual
 
 # For Developers
 
-* [Building splonebox](buildingsplonebox)
-* [Contributing](contributing)
-    * [Testing](Testing)
-* [Development tips](developmenttips)
-* [Coding Conventions](codingconventions)
-* [Documentation](devdocumentation)
-    * [Plugin Architecture](pluginarchitecture)
+* Building splonebox
+* Contributing
+    * Testing
+* Development tips
+* Coding Conventions
+* Documentation
+    * Plugin Architecture
     * [Event Queue](eventqueue)
-    * [API](api)
-    * [Code Overview](codeoverview)
-    * [How to generate doxygen](doxygen)
+    * API
+    * Code Overview
+    * How to generate doxygen
