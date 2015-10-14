@@ -13,7 +13,7 @@
 
 # For Developers
 
-* Building splonebox
+* [Building splonebox](buildingsplonebox)
 * Contributing
     * Testing
 * Development tips
