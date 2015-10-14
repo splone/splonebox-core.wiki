@@ -7,7 +7,7 @@ General Requirements:
 
 Platform-specific requirements are listed below.
 
-# Archlinux
+## Archlinux
 
 ```bash
 ~ pacman -S libuv msgpack-c base-devel cmake redis hiredis cmocka
