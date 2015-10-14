@@ -1,5 +1,3 @@
-Welcome to the splonebox-core wiki!
-
 # For everyone
 * [Introduction](introduction)
 * [Troubleshooting](troubleshooting)
