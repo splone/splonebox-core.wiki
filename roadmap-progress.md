@@ -1,0 +1,15 @@
+# Planned
+
+# In-Progress
+
+# Completed
+* Implement msgpack-rpc remote API
+* Introduce CMake build system
+* Implement event queue mechanism based on a parent/child relationship and BSDs `queue.h`
+* Introduce own `string` which includes a length and use this in favour of cstrings
+* Implement option parser based on `getopt.h`
+* Introduce BSDs size-bounded string copying and concatenation function `strlcpy`
+* Introduce BSDs `reallocarray` function for memory allocation
+* Implement hashmap using [klib](https://github.com/attractivechaos/klib)'s khash lib
+* Introduce cmocka unit-testing framework
+* Implement connection server and all I/O with platform independent libuv
