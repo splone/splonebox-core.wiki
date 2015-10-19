@@ -17,7 +17,7 @@
 * Contributing
     * Testing
 * Development tips
-* Coding Conventions
+* [[Coding Conventions]]
 * Documentation
     * Plugin Architecture
     * [Event Queue](eventqueue)
