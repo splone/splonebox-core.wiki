@@ -21,6 +21,6 @@
 * Documentation
     * Plugin Architecture
     * [Event Queue](eventqueue)
-    * API
+    * [[API]]
     * Code Overview
     * How to generate doxygen
