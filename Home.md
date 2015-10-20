@@ -14,7 +14,7 @@
 # For Developers
 
 * [Building splonebox](buildingsplonebox)
-* Contributing
+* [[Contributing]]
     * Testing
 * Development tips
 * [[Coding Conventions]]
