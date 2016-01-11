@@ -55,7 +55,7 @@ The register call is intended to be handled, if valid, by the core.:
 			],
 			[
 				...
-      			]
+      		]
 		]
 
 	]
