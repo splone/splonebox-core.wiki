@@ -54,8 +54,8 @@ The register call is intended to be handled, if valid, by the core.:
 				[<arg (="")>, <arg(=0)>] # Some Value is given to identify the type
 			],
 			[
-      ...
-      ]
+				...
+      			]
 		]
 
 	]
