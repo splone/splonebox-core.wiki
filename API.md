@@ -24,6 +24,12 @@ response type:
 ```
 
 #### Error responses
+
+##### Invalid request fails at server
+![](res/spec/request_error_at_core.png)
+##### Invalid request fails at client
+![](res/spec/request_error_at_client.png)
+
 Errors may occur at the server or at a remote client. Either way the response has
 this form:
 
@@ -38,7 +44,7 @@ The register call is intended to be handled, if valid, by the core.:
 ```
 [
 	msgid, # some random number.
-	type,  # 0 Since it is a Request Type 
+	type,  # 0 Since it is a Request Type
 	method, # "register" for obvious reasons
 	[
 		[                          # Metadata
@@ -48,7 +54,7 @@ The register call is intended to be handled, if valid, by the core.:
 			...
 		],
 		[                          # List of functions
-			[                      # Function description 
+			[                      # Function description
 				<function name>,
 				<function descripton>,
 				[<arg (="")>, <arg(=0)>] # Some Value is given to identify the type
@@ -62,6 +68,8 @@ The register call is intended to be handled, if valid, by the core.:
 ]
 ```
 #### Valid  call
+![](res/spec/valid_register_request.png)
+
 If the register call was successful the following message should be returned by
 the core:
 
@@ -97,6 +105,8 @@ of the call_id and waits for the response to get the id.
 ```
 
 #### Valid call
+![](res/spec/valid_run_request.png)
+
 If the run call was successful the following message should be returned by the
 executing client:
 
