@@ -48,7 +48,7 @@ The register call is intended to be handled, if valid, by the core.:
 	method, # "register" for obvious reasons
 	[
 		[                          # Metadata
-			<api key>,
+			<plugin identifier>,
 			<plugin name>,
 			<description>,
 			...
@@ -92,6 +92,7 @@ of the call_id and waits for the response to get the id.
 	method, # "run" for obvious reasons
 	[
     [                          # Metadata
+	   <plugin identifier>,
 	   <call id>
 	  ],
 		<function name>,
@@ -129,6 +130,21 @@ successfully.
     [
       <result>
     ]
+  ]
+]
+```
+
+### Stop [WIP]
+
+Terminates the execution of the run call which is identified by `call_id`
+
+```
+[
+  0,  # request
+  m_id, # random number
+  "stop",
+  [
+    call_id # call id specified by the core @ run call    
   ]
 ]
 ```
