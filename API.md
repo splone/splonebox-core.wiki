@@ -132,3 +132,18 @@ successfully.
   ]
 ]
 ```
+
+### Stop [WIP]
+
+Terminates the execution of the run call which is identified by `call_id`
+
+```
+[
+  0,  # request
+  m_id, # random number
+  "stop",
+  [
+    call_id # call id specified by the core @ run call    
+  ]
+]
+```
