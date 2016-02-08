@@ -48,7 +48,7 @@ The register call is intended to be handled, if valid, by the core.:
 	method, # "register" for obvious reasons
 	[
 		[                          # Metadata
-			<api key>,
+			<plugin identifier>,
 			<plugin name>,
 			<description>,
 			...
