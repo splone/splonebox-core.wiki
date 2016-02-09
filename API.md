@@ -92,7 +92,7 @@ of the call_id and waits for the response to get the id.
 	method, # "run" for obvious reasons
 	[
     [                          # Metadata
-	   <plugin identifier>,
+	   <(target) plugin identifier>,
 	   <call id>
 	  ],
 		<function name>,
@@ -112,7 +112,7 @@ If the run call was successful the following message should be returned by the
 executing client:
 
 ```
-[1 , request_msgid, nil, [call_id]]
+[1 , request_msgid, nil, [<(target)plugin identifier> ,call_id]]
 ```
 
 ### Result [WIP]
