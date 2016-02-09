@@ -123,7 +123,7 @@ If the run call was successful the following message should be returned by the
 executing client:
 
 ```
-[1 , request_msgid, nil, [<(target)plugin identifier> ,call_id]]
+[1 , request_msgid, nil, [call_id]]
 ```
 
 ### Result [WIP]
