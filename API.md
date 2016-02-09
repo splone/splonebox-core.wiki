@@ -113,7 +113,7 @@ Client1 doesn't know the 'call_id' yet. The targets identifier must be provided 
   
 #### core to client2
 After validating the message, the core creates an unique 'call_id' and forwards the message to client2. 
-To avoid redundancy we don't send client_2's identifier. 
+To avoid redundancy the plugin's identifier is **not** set. (If the identifier is set, the message is considered invalid)  
 
 #### client2 to core to client1
 For response messages it is mandatory that client1 receives the 'call_id' specified by the core.
