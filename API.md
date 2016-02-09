@@ -70,6 +70,16 @@ The register call is intended to be handled, if valid, by the core.:
 #### Valid  call
 ![](res/spec/valid_register_request.png)
 
+#### client1 to core
+Client1 doesn't know the 'call_id' yet. The targets identifier must be provided to allow multiple instances of one plug-in.
+  
+#### core to client2
+After validating the message, the core creates an unique 'call_id' and forwards the message to client2. 
+To avoid redundancy we don't send client_2's identifier. 
+
+#### client2 to core to client1
+For response messages it is mandatory that client1 receives the 'call_id' specified by the core.
+
 If the register call was successful the following message should be returned by
 the core:
 
