@@ -48,7 +48,7 @@ The register call is intended to be handled, if valid, by the core.:
 	method, # "register" for obvious reasons
 	[
 		[                          # Metadata
-			<plugin identifier>,
+			<plugin long term public key>,
 			<plugin name>,
 			<description>,
 			...
@@ -92,7 +92,7 @@ of the call_id and waits for the response to get the id.
 	method, # "run" for obvious reasons
 	[
     [                          # Metadata
-	   <(target) plugin identifier>,
+	   <(target) plugin long term public key>,
 	   <call id>
 	  ],
 		<function name>,
@@ -109,11 +109,11 @@ of the call_id and waits for the response to get the id.
 ![](res/spec/valid_run_request.png)
 
 #### client1 to core
-Client1 doesn't know the 'call_id' yet. The targets identifier must be provided to allow multiple instances of one plug-in.
+Client1 doesn't know the 'call_id' yet. The targets identifier (plugin long term public key) must be provided to allow multiple instances of one plug-in.
   
 #### core to client2
 After validating the message, the core creates an unique 'call_id' and forwards the message to client2. 
-To avoid redundancy the plugin's identifier is **not** set. (If the identifier is set, the message is considered invalid)  
+To avoid redundancy the plugin's identifier (plugin long term public key) is **not** set. (If the identifier is set, the message is considered invalid)  
 
 #### client2 to core to client1
 For response messages it is mandatory that client1 receives the 'call_id' specified by the core.
