@@ -159,3 +159,19 @@ Terminates the execution of the run call which is identified by `call_id`
   ]
 ]
 ```
+
+
+### Error (?) [WIP]
+This request will be sent if an error occurs on API-level.
+
+```
+[
+  0,  # request
+  m_id, # random number
+  "stop",
+  [
+    call_id, # call id specified by the core @ run call 
+    error    # error message? 
+  ]
+]
+```
