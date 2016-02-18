@@ -8,6 +8,10 @@ the following properties:
 * A child queue has only one parent queue
 * A parent queue has 0-*n* child queue(s)
 
+The queuing mechanism is visualized in the following graphic:
+
+![](images/queue.png)
+
 This method of queuing events allows to prioritize a single child event queue(s) (when in idle state the main loop polls the parent queue). Thus, this allows us to temporarily stop processing event(s) from the parent queue and focus on a single 
 child queue.
 
