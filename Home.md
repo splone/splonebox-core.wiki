@@ -20,7 +20,7 @@
 * [[Coding Conventions]]
 * Documentation
     * Plugin Architecture
-    * [Event Queue](eventqueue)
+    * [Event Queue](Event-queue)
     * [[API]]
     * Code Overview
     * How to generate doxygen
