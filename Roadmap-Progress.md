@@ -1,6 +1,8 @@
 # Planned
 
 # In-Progress
+* Implement unit tests
+* Implement handling for wrappers
 
 # Completed
 * Implement msgpack-rpc remote API
