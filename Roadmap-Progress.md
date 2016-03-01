@@ -3,9 +3,9 @@
 # In-Progress
 * Implement unit tests
 * Implement handling for wrappers
+* Implement msgpack-rpc remote API
 
 # Completed
-* Implement msgpack-rpc remote API
 * Introduce CMake build system
 * Implement event queue mechanism based on a parent/child relationship and BSDs `queue.h`
 * Introduce own `string` which includes a length and use this in favour of cstrings
