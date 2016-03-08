@@ -23,5 +23,6 @@
     * Plugin Architecture
     * [Event Queue](Event-queue)
     * [[API]]
+    * [[Crypto]]
     * Code Overview
     * How to generate doxygen
