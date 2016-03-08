@@ -4,6 +4,7 @@
 * Implement unit tests
 * Implement handling for wrappers
 * Implement msgpack-rpc remote API
+* Implement crypto-stack based on tweetnacl library
 
 # Completed
 * Introduce CMake build system
