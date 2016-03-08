@@ -1,1 +1,9 @@
 # Packet format
+
+## Client tunnel packet
+A tunnel packet is a 224-byte packet with the following contents:
+8 bytes: the ASCII bytes "oqQN2ka**T**".
+8 bytes: packet length
+8 bytes: a client-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-client" to form a 24-byte nonce.
+80 bytes: a cryptographic box encrypted and authenticated to the server's long-term public key S from the client's short-term public key C' using this 24-byte nonce. The 64-byte plaintext inside the box has the following contents:
+64 bytes: all zero.
