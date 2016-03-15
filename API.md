@@ -106,7 +106,7 @@ of the call_id and waits for the response to get the id.
 ```
 
 #### Valid call
-![](res/spec/valid_run_request.png)
+![](images/api-call-run.png)
 
 #### client1 to core
 Client1 doesn't know the 'call_id' yet. The targets identifier (plugin long term public key) must be provided to allow multiple instances of one plug-in.
