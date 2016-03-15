@@ -26,7 +26,7 @@ response type:
 #### Error responses
 
 ##### Invalid request fails at server
-![](res/spec/request_error_at_core.png)
+![](images/api-call-error-server.png)
 ##### Invalid request fails at client
 ![](res/spec/request_error_at_client.png)
 
@@ -129,6 +129,10 @@ executing client:
 ### Result [WIP]
 A result call is sent by an executing client after an execution has terminated
 successfully.
+
+![](images/api-call-result.png)
+
+
 ```
 [
   0,  # request
