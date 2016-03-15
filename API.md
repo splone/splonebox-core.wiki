@@ -68,7 +68,7 @@ The register call is intended to be handled, if valid, by the core.:
 ]
 ```
 #### Valid  call
-![](res/spec/valid_register_request.png)
+![](images/api-call-register.png)
 
 If the register call was successful the following message should be returned by
 the core:
