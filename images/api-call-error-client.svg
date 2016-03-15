@@ -90,7 +90,7 @@
      inkscape:pageopacity="0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.979899"
-     inkscape:cx="234.87905"
+     inkscape:cx="243.11688"
      inkscape:cy="644.99599"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
@@ -116,7 +116,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -661,6 +661,6 @@
          id="tspan4369-71"
          x="217.19939"
          y="104.22906"
-         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:condensed;font-size:10px;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue Bold Condensed'">[1, msgid2, [errno, &quot;Error&quot;], nil]</tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:condensed;font-size:10px;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue Bold Condensed'">[1, msgid1, [errno, &quot;Error&quot;], nil]</tspan></text>
   </g>
 </svg>
