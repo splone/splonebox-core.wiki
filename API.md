@@ -28,7 +28,7 @@ response type:
 ##### Invalid request fails at server
 ![](images/api-call-error-server.png)
 ##### Invalid request fails at client
-![](res/spec/request_error_at_client.png)
+![](images/api-call-error-client.png)
 
 Errors may occur at the server or at a remote client. Either way the response has
 this form:
