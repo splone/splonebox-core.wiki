@@ -129,7 +129,10 @@ executing client:
 ### Result [WIP]
 A result call is sent by an executing client after an execution has terminated
 successfully.
+
 ![](images/api-call-result.png)
+
+
 ```
 [
   0,  # request
