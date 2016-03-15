@@ -26,7 +26,7 @@ response type:
 #### Error responses
 
 ##### Invalid request fails at server
-![](res/spec/request_error_at_core.png)
+![](images/api-call-error-server.png)
 ##### Invalid request fails at client
 ![](res/spec/request_error_at_client.png)
 
