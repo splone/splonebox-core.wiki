@@ -473,14 +473,14 @@
          y="406.19955"
          style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:condensed;font-size:12.5px;line-height:125%;font-family:'Helvetica Neue';-inkscape-font-specification:'Helvetica Neue, Bold Condensed';text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#666666;fill-opacity:1">Public ephemeral key server</tspan></text>
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#e24c33;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#49b087;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 177.4608,-5.7404899 395.20177,0"
        id="path4244"
        inkscape:connector-curvature="0"
        inkscape:export-xdpi="233.26134"
        inkscape:export-ydpi="233.26134" />
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#e24c33;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#49b087;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 182.3853,34.25951 392.56034,0"
        id="path4250"
        inkscape:connector-curvature="0"
@@ -504,28 +504,14 @@
        id="path9250-6"
        d="m 568.76597,-11.872479 -2.4898,2.4897924 3.73469,3.7346947 -3.73469,3.734695 2.4898,2.48979904 6.22449,-6.22449404 -6.22449,-6.2244871 z"
        inkscape:connector-curvature="0"
-       style="fill:#49b087;fill-opacity:1;stroke:none;stroke-opacity:1"
+       style="fill:#e24c33;fill-opacity:1;stroke:none;stroke-opacity:1"
        inkscape:export-xdpi="233.26134"
        inkscape:export-ydpi="233.26134" />
     <path
        id="path9250-6-8-2"
        d="m 186.12177,28.03824 2.4898,2.48979 -3.73469,3.7347 3.73469,3.73469 -2.4898,2.4898 -6.22449,-6.22449 6.22449,-6.22449 z"
        inkscape:connector-curvature="0"
-       style="fill:#49b087;fill-opacity:1;stroke:none;stroke-opacity:1"
-       inkscape:export-xdpi="233.26134"
-       inkscape:export-ydpi="233.26134" />
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#e24c33;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
-       d="m 177.4608,-45.74049 30,0 0,-30 -60,0 0,30 z"
-       id="path4317"
-       inkscape:connector-curvature="0"
-       inkscape:export-xdpi="233.26134"
-       inkscape:export-ydpi="233.26134" />
-    <path
-       style="fill:none;fill-rule:evenodd;stroke:#e24c33;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
-       d="m 577.4608,-45.74049 30,0 0,-30 -60,0 0,30 z"
-       id="path4321"
-       inkscape:connector-curvature="0"
+       style="fill:#e24c33;fill-opacity:1;stroke:none;stroke-opacity:1"
        inkscape:export-xdpi="233.26134"
        inkscape:export-ydpi="233.26134" />
     <text
