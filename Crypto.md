@@ -11,6 +11,8 @@ A tunnel packet is a 136-byte packet with the following contents:
 * 80 bytes: a cryptographic box encrypted and authenticated to the server's long-term public key S from the client's short-term public key C' using this 24-byte nonce. The 64-byte plaintext inside the box has the following contents:
   * 64 bytes: all zero.
 
+## Client message packet
+
 ## Server tunnel packet
 A tunnel packet is a 72-byte packet with the following contents:  
 * 8 bytes: the ASCII bytes "rZQTd2n**T**".  
@@ -18,3 +20,5 @@ A tunnel packet is a 72-byte packet with the following contents:
 * 8 bytes: a server-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-server" to form a 24-byte nonce.  
 * 48 bytes: a cryptographic box encrypted and authenticated to the client's short-term public key C' from the server's long-term public key S using this 24-byte nonce. The 32-byte plaintext inside the box has the following contents:  
   * 32 bytes: the server's short-term public key S'.
+
+## Server message packet
