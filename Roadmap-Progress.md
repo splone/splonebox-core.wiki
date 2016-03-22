@@ -2,14 +2,15 @@
 * database
 * user interface
 * logging in syslog
-* stop API call
+* API call "stop"
+* API call "pause"
 
 # In-Progress
 * Implement unit tests
 * Implement handling for wrappers
 * Implement msgpack-rpc remote API
 * Implement crypto-stack based on tweetnacl library
-* result API call
+* API call "result"
 
 # Completed
 * Introduce CMake build system
