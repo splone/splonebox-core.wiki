@@ -1,4 +1,7 @@
 # Planned
+* database
+* user interface
+* logging in syslog
 
 # In-Progress
 * Implement unit tests
