@@ -1,3 +1,5 @@
+splonebox uses a hybrid protocol for key exchange which combines the advantages of symmetric and public key encryption. The public key encryption is used to establish a shared secret that can be used as a symmetric key. The protocol is inspired by the [minimaLT protocol](https://cr.yp.to/tcpip/minimalt-20130522.pdf) and [curvecp protocol](https://curvecp.org/index.html).
+
 # Connection overview
 
 A connection begins with a **client tunnel packet** from the client. In response the server sends a **server tunnel packet**. The server is free to send any number of **server message packets** after it sees the client tunnel packet. The client is free to send any number of **client message packets** after it sees the server tunnel packet.
