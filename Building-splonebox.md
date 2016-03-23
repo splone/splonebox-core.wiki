@@ -98,12 +98,3 @@ cleanup everything
 ```bash
 ~ make VERBOSE=1
 ```
-
-# make vs. ninja
-
-*ninja* is our preferred build system, if you want to use *make* instead, just change the *BUILD_TYPE* and *BUILD_TOOL* in *Makefile* as follows:
-
-```Makefile
-BUILD_TOOL = $(MAKE)
-BUILD_TYPE := Unix Makefiles
-```
