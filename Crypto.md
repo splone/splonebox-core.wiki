@@ -1,5 +1,3 @@
-# [WIP]
-
 # Connection overview
 
 A connection begins with a **client tunnel packet** from the client. In response the server sends a **server tunnel packet**. The server is free to send any number of **server message packets** after it sees the client tunnel packet. The client is free to send any number of **client message packets** after it sees the server tunnel packet.
