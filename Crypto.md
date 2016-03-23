@@ -10,7 +10,7 @@ A connection begins with a **client tunnel packet** from the client. In response
 A tunnel packet is a 136-byte packet with the following contents:  
 * 8 bytes: the ASCII bytes "oqQN2ka**T**".  
 * 8 bytes: packet length.  
-* 8 bytes: a client-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-client" to form a 24-byte nonce.  
+* 8 bytes: a client-selected compressed odd nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-client" to form a 24-byte nonce.  
 * 32 bytes: the client's short-term public key C'.  
 * 80 bytes: a cryptographic box encrypted and authenticated to the server's long-term public key S from the client's short-term public key C' using this 24-byte nonce. The 64-byte plaintext inside the box has the following contents:
   * 64 bytes: all zero.
@@ -19,7 +19,7 @@ A tunnel packet is a 136-byte packet with the following contents:
 A Message packet from the client is a (40+M)-byte packet with the following contents:
 * 8 bytes: the ASCII bytes "oqQN2ka**M**".  
 * 8 bytes: packet length.  
-* 8 bytes: a client-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-client" to form a 24-byte nonce.  
+* 8 bytes: a client-selected compressed odd nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-client" to form a 24-byte nonce.  
 * 16+M bytes: a cryptographic box encrypted and authenticated to the server's short-term public key S' from the client's short-term public key C' using this 24-byte nonce. The M-byte plaintext inside the box has the following contents:
   * M bytes: a message.
 
@@ -27,7 +27,7 @@ A Message packet from the client is a (40+M)-byte packet with the following cont
 A tunnel packet is a 72-byte packet with the following contents:  
 * 8 bytes: the ASCII bytes "rZQTd2n**T**".  
 * 8 bytes: packet length.  
-* 8 bytes: a server-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-server" to form a 24-byte nonce.  
+* 8 bytes: a server-selected compressed even nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-server" to form a 24-byte nonce.  
 * 48 bytes: a cryptographic box encrypted and authenticated to the client's short-term public key C' from the server's long-term public key S using this 24-byte nonce. The 32-byte plaintext inside the box has the following contents:  
   * 32 bytes: the server's short-term public key S'.
 
@@ -35,6 +35,6 @@ A tunnel packet is a 72-byte packet with the following contents:
 A Message packet from the server is a (40+M)-byte packet with the following contents:
 * 8 bytes: the ASCII bytes "rZQTd2n**M**".  
 * 8 bytes: packet length.  
-* 8 bytes: a server-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-server" to form a 24-byte nonce.  
+* 8 bytes: a server-selected compressed even nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-server" to form a 24-byte nonce.  
 * 16+M bytes: a cryptographic box encrypted and authenticated to the client's short-term public key C' from the server's short-term public key S' using this 24-byte nonce. The M-byte plaintext inside the box has the following contents:
   * M bytes: a message.
