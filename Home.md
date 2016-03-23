@@ -1,6 +1,6 @@
 # For everyone
 * [Introduction](introduction)
-* FAQ
+* [FAQ](faq)
 * [Roadmap/Progress](Roadmap Progress)
 
 # For Users
