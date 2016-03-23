@@ -1,5 +1,5 @@
 # For everyone
-* Introduction
+* [Introduction](introduction)
 * Troubleshooting
 * FAQ
 * [Roadmap/Progress](Roadmap Progress)
