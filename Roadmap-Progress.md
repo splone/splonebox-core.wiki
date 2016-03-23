@@ -1,7 +1,6 @@
 # Planned
 * database for results gained by agents
 * user interface
-* logging in syslog
 * API call "stop"
 * API call "pause"
 
