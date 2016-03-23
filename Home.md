@@ -6,7 +6,7 @@
 
 # For Users
 
-* Installing splonebox
+* [Installing splonebox](installing-splonebox)
 * Documentation
     * User Manual (--help)
     * Plugin Manual
