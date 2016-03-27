@@ -7,7 +7,7 @@
 
 * [Installing splonebox](installing-splonebox)
 * Documentation
-    * User Manual (--help)
+    * [User Manual (--help)](User-manual)
     * Plugin Manual
 
 # For Developers
