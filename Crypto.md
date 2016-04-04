@@ -48,10 +48,10 @@ A Message packet from the server is a (40+M)-byte packet with the following cont
 ---
 
 ### Client hello packet
-* 8 bytes: the ASCII bytes "QvnQ5XlH".
+* 8 bytes: the ASCII bytes "oqQN2kaH".
 * 32 bytes: the client's short-term public key C'.
 * 64 bytes: all zero.
-* 8 bytes: a client-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "CurveCP-client-H" to form a 24-byte nonce.
+* 8 bytes: a client-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-client" to form a 24-byte nonce.
 * 80 bytes: a cryptographic box encrypted and authenticated to the server's long-term public key S from the client's short-term public key C' using this 24-byte nonce. The 64-byte plaintext inside the box has the following contents:
   * 64 bytes: all zero.
 
@@ -59,8 +59,8 @@ A Message packet from the server is a (40+M)-byte packet with the following cont
 
 A Cookie packet is a 200-byte packet with the following format:
 
-* 8 bytes: the ASCII bytes "RL3aNMXK".
-* 16 bytes: a server-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "CurveCPK" to form a 24-byte nonce.
+* 8 bytes: the ASCII bytes "rZQTd2nC".
+* 16 bytes: a server-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonePK" to form a 24-byte nonce.
 * 144 bytes: a cryptographic box encrypted and authenticated to the client's short-term public key C' from the server's long-term public key S using this 24-byte nonce. The 128-byte plaintext inside the box has the following contents:
 * 32 bytes: the server's short-term public key S'.
 * 96 bytes: the server's cookie.
@@ -69,14 +69,31 @@ A Cookie packet is a 200-byte packet with the following format:
 
 An Initiate packet is a (544+M)-byte packet with the following contents, where M is a multiple of 16 between 16 and 640:
 
-* 8 bytes: the ASCII bytes "QvnQ5XlI".
+* 8 bytes: the ASCII bytes "rZQTd2nI".
 * 32 bytes: the client's short-term public key C'.
 * 96 bytes: the server's cookie.
-* 8 bytes: a client-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "CurveCP-client-I" to form a 24-byte nonce.
+* 8 bytes: a client-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-client" to form a 24-byte nonce.
 368+M bytes: a cryptographic box encrypted and authenticated to the server's short-term public key S' from the client's short-term public key C' using this 24-byte nonce. The (352+M)-byte plaintext inside the box has the following contents:
   * 32 bytes: the client's long-term public key C.
-  * 16 bytes: a client-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "CurveCPV" to form a 24-byte nonce.
+  * 16 bytes: a client-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonePV" to form a 24-byte nonce.
   * 48 bytes: a cryptographic box encrypted and authenticated to the server's long-term public key S from the client's long-term public key C using this 24-byte nonce. The 32-byte plaintext inside the box has the following contents:
   * 32 bytes: the client's short-term public key C'.
-  * 256 bytes: the server's domain name, in DNS format (between 1 and 255 bytes), zero-padded to 256 bytes.
+  * M bytes: a message.
+
+### Server message packet details
+
+A Message packet from the server is a (64+M)-byte packet with the following contents, where M is a multiple of 16 between 16 and 1088:
+* 8 bytes: the ASCII bytes "rZQTd2nM".
+* 8 bytes: a server-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-server" to form a 24-byte nonce.
+  * 16+M bytes: a cryptographic box encrypted and authenticated to the client's short-term public key C' from the server's short-term public key S' using this 24-byte nonce. The M-byte plaintext inside the box has the following contents:
+  * M bytes: a message.
+
+### Client Message packet details
+
+A Message packet from the client is a (96+M)-byte packet with the following contents, where M is a multiple of 16 between 16 and 1088:
+
+* 8 bytes: the ASCII bytes "oqQN2kaM".
+* 32 bytes: the client's short-term public key C'.
+* 8 bytes: a client-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-client" to form a 24-byte nonce.
+  * 16+M bytes: a cryptographic box encrypted and authenticated to the server's short-term public key S' from the client's short-term public key C' using this 24-byte nonce. The M-byte plaintext inside the box has the following contents:
   * M bytes: a message.
