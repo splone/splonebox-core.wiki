@@ -48,6 +48,9 @@ A Message packet from the server is a (40+M)-byte packet with the following cont
 ---
 
 ### Client hello packet
+
+A Hello packet is a 192-byte packet with the following contents:
+
 * 8 bytes: the ASCII bytes "oqQN2kaH".
 * 32 bytes: the client's short-term public key C'.
 * 64 bytes: all zero.
