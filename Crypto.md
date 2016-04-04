@@ -60,7 +60,7 @@ A Hello packet is a 192-byte packet with the following contents:
 
 ### Server cookie packet details
 
-A Cookie packet is a 200-byte packet with the following format:
+A Cookie packet is a 168-byte packet with the following format:
 
 * 8 bytes: the ASCII bytes "rZQTd2nC".
 * 16 bytes: a server-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonePK" to form a 24-byte nonce.
