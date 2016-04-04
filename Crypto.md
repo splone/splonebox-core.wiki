@@ -94,7 +94,7 @@ A Message packet from the server is a (32+M)-byte packet with the following cont
 
 ### Client Message packet details
 
-A Message packet from the client is a (64+M)-byte packet with the following contents, where M is a multiple of 16 between 16 and 1088:
+A Message packet from the client is a (64+M)-byte packet with the following contents:
 
 * 8 bytes: the ASCII bytes "oqQN2kaM".
 * 32 bytes: the client's short-term public key C'.
