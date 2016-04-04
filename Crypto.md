@@ -70,7 +70,7 @@ A Cookie packet is a 168-byte packet with the following format:
 
 ### Client initiate packet details
 
-An Initiate packet is a (544+M)-byte packet with the following contents, where M is a multiple of 16 between 16 and 640:
+An Initiate packet is a (256+M)-byte packet with the following contents:
 
 * 8 bytes: the ASCII bytes "rZQTd2nI".
 * 32 bytes: the client's short-term public key C'.
@@ -85,7 +85,8 @@ An Initiate packet is a (544+M)-byte packet with the following contents, where M
 
 ### Server message packet details
 
-A Message packet from the server is a (64+M)-byte packet with the following contents, where M is a multiple of 16 between 16 and 1088:
+A Message packet from the server is a (32+M)-byte packet with the following contents:
+
 * 8 bytes: the ASCII bytes "rZQTd2nM".
 * 8 bytes: a server-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-server" to form a 24-byte nonce.
   * 16+M bytes: a cryptographic box encrypted and authenticated to the client's short-term public key C' from the server's short-term public key S' using this 24-byte nonce. The M-byte plaintext inside the box has the following contents:
@@ -93,7 +94,7 @@ A Message packet from the server is a (64+M)-byte packet with the following cont
 
 ### Client Message packet details
 
-A Message packet from the client is a (96+M)-byte packet with the following contents, where M is a multiple of 16 between 16 and 1088:
+A Message packet from the client is a (64+M)-byte packet with the following contents, where M is a multiple of 16 between 16 and 1088:
 
 * 8 bytes: the ASCII bytes "oqQN2kaM".
 * 32 bytes: the client's short-term public key C'.
