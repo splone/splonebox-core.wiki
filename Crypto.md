@@ -94,10 +94,9 @@ A Message packet from the server is a (32+M)-byte packet with the following cont
 
 ### Client Message packet details
 
-A Message packet from the client is a (64+M)-byte packet with the following contents:
+A Message packet from the client is a (32+M)-byte packet with the following contents:
 
 * 8 bytes: the ASCII bytes "oqQN2kaM".
-* 32 bytes: the client's short-term public key C'.
 * 8 bytes: a client-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-client" to form a 24-byte nonce.
 * 16+M bytes: a cryptographic box encrypted and authenticated to the server's short-term public key S' from the client's short-term public key C' using this 24-byte nonce. The M-byte plaintext inside the box has the following contents:
   * M bytes: a message.
