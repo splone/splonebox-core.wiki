@@ -42,6 +42,7 @@ An Initiate packet is a (256+M)-byte packet with the following contents:
   * 16 bytes: a client-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonePV" to form a 24-byte nonce.
   * 48 bytes: a cryptographic box encrypted and authenticated to the server's long-term public key S from the client's long-term public key C using this 24-byte nonce. The 32-byte plaintext inside the box has the following contents:
     * 32 bytes: the client's short-term public key C'.
+    * 32 bytes: server's short term public key S' 
   * M bytes: a message.
 
 ### Server message packet details
