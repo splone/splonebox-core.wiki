@@ -45,7 +45,7 @@ An Initiate packet is a (256)-byte packet with the following contents:
 
 ### Server message packet details
 
-A Message packet from the server is a (64+M)-byte packet with the following contents:
+A Message packet from the server is a (104+M)-byte packet with the following contents:
 
 * 8 bytes: the ASCII bytes "rZQTd2nM".
 * 8 bytes: a server-selected compressed nonce in little-endian form. This compressed nonce is implicitly prefixed by "splonebox-server" to form a 24-byte nonce.
