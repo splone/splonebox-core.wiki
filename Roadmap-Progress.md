@@ -8,10 +8,11 @@
 * Implement unit tests
 * Implement handling for wrappers
 * Implement msgpack-rpc remote API
-* Implement crypto-stack based on tweetnacl library
 * API call "result"
 
 # Completed
+* encryption and authentication for RPC communication
+* `.boxrc` configuration file
 * Introduce CMake build system
 * Implement event queue mechanism based on a parent/child relationship and BSDs `queue.h`
 * Introduce own `string` which includes a length and use this in favour of cstrings
