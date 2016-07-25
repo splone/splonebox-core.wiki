@@ -93,7 +93,7 @@ This call returns the registered plugins:
 ]
 ```
 
-## Valid call
+## Response
 
 
 ```
