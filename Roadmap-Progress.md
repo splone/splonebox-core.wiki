@@ -8,9 +8,9 @@
 * Implement unit tests
 * Implement handling for wrappers
 * Implement msgpack-rpc remote API
-* API call "result"
 
 # Completed
+* API call "result"
 * encryption and authentication for RPC communication
 * `.boxrc` configuration file
 * Introduce CMake build system
