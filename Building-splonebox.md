@@ -21,6 +21,8 @@ set CC and CXX environment variable
 ```bash
 ~ export CC=/usr/bin/clang 
 ~ export CXX=/usr/bin/clang++ 
+~ cd path/to/splonebox-core
+path/to/splonebox-core % cmake CMakeLists.txt
 ```
 
 # Build sb
